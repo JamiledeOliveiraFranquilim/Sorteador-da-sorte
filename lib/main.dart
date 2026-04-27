@@ -15,7 +15,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Sorteador SENAI'),
+      home: const MyHomePage(title: 'Tente sua sorte'),
       debugShowCheckedModeBanner: false,
     );
   }
@@ -36,7 +36,7 @@ class _MyHomePageState extends State<MyHomePage> {
 
   void sortearNumero() {
     setState(() {
-      numeroSorteado = Random().nextInt(100) + 1; // 1 a 100
+      numeroSorteado = Random().nextInt(100) + 1;
     });
   }
 
@@ -71,7 +71,7 @@ class _MyHomePageState extends State<MyHomePage> {
 
             ElevatedButton(
               onPressed: sortearNumero,
-              child: const Text("Tentar a Sorte"),
+              child: const Text("Clique"),
             ),
           ],
         ),
